@@ -20,6 +20,24 @@ Une fois le script exécuté correctement, on trouvera dans son répertoire deux
 1. `embed.ipxe` correspond au script de démarrage iPXE propre à votre projet
 2. `ipxe.*` correspond à l'image bootable propre à votre projet, ce fichier peut prendre les extensions `.iso` ou  `.usb` en fonction du premier argument fournit au script.
 
+## Erreurs
+
+Liste des erreurs possible par code d’erreurs
+
+### 1
+
+Arguments manquant, voir la rubrique syntaxe pour plus d'aide
+
+### 2
+
+La valeur du premier argument n'est pas bonne. Cet argument peut prendre que deux valeur:
+
+- cd
+- usb
+
+Voir rubrique syntaxe pour plus d'aide.
+
+
 ## Algorithme
 
 Le script se déroule en cinq étapes:

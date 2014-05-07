@@ -19,6 +19,7 @@ Une fois cette commande exécuté les images (iso) des différentes distribution
 ## Algorithme
 
 Le script exécutè sans erreurs va faire les étapes suivantes:
+
 1. établir une liste des distribution dans le répertoire [distrib](https://github.com/Ricain/ipexpress/wiki/distrib)
 2. établir une liste des fichiers à monter en lisant les fichiers `param.json` de chaque distribution
 3. appelle la commande `mount -o loop` pour chaque distribution dans le répertoire [mounted](https://github.com/Ricain/ipexpress/tree/master/nfs/mounted)

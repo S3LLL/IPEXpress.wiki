@@ -59,7 +59,7 @@ Probleme lors de la création du fichier `embed.ipxe`. Cela peut être du à des
 
 ### 6 et 7
 
-Probleme lors de la compilation. 6 si la compilation renvoie un code d’erreur. 7 si l'erreur est renvoyer par une exception. Dans les deux cas l'image (si elle a été crée) est corrompu. 
+Probleme lors de la compilation. 6 si la compilation renvoie un code d’erreur. 7 si l'erreur est renvoyer par une exception. Dans les deux cas l'image (si elle a été crée) est corrompue. 
 
 ### 10
 

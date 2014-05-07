@@ -1,4 +1,4 @@
-Page de manuel pour le script [mount](https://github.com/Ricain/ipexpress/blob/master/nfs/mount)
+Page de manuel pour le script [mount](https://github.com/Ricain/ipexpress/blob/master/nfs/mount) situé dans le répertoire [nfs](https://github.com/Ricain/ipexpress/wiki/nfs).
 
 ## Usage
 

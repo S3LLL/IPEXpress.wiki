@@ -1,0 +1,1 @@
+Page de manuel pour le script [mount](https://github.com/Ricain/ipexpress/blob/master/nfs/mount)

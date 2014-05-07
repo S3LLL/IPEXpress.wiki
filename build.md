@@ -1,4 +1,4 @@
-Page de manuel pour l’exécutable [build](https://github.com/Ricain/ipexpress/blob/master/boot/build)
+Page de manuel pour l’exécutable [build](https://github.com/Ricain/ipexpress/blob/master/boot/build) situé dans le répertoire [boot](https://github.com/Ricain/ipexpress/wiki/boot).
 
 ## Usage
 

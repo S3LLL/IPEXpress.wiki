@@ -1,4 +1,4 @@
-Page de manuel pour le script [umount](https://github.com/Ricain/ipexpress/blob/master/nfs/umount)
+Page de manuel pour le script [umount](https://github.com/Ricain/ipexpress/blob/master/nfs/umount) situé dans le répertoire [nfs](https://github.com/Ricain/ipexpress/wiki/nfs).
 
 ## Usage
 

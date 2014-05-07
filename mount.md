@@ -1,10 +1,10 @@
 Page de manuel pour le script [mount](https://github.com/Ricain/ipexpress/blob/master/nfs/mount)
 
-# Usage
+## Usage
 
 Ce script python sert à monter les différentes distributions disponible dans le répertoire [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) 
 
-# Syntaxe
+## Syntaxe
 
 Ce script ne prend aucun argument, simplement:
 
@@ -12,10 +12,21 @@ Ce script ne prend aucun argument, simplement:
 
 *Note: ce script a besoin d'avoir les privilèges root afin d'utiliser la commande `mount`*
 
-# Résultat
+## Résultat
 
-# Algorithme
+Une fois cette commande exécuté les images (iso) des différentes distributions situé dans [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) seront monté dans le répertoire [mounted](https://github.com/Ricain/ipexpress/tree/master/nfs/mounted). Dans ce dernier un répertoire sera crée par distribution.
 
-# Erreurs
+## Algorithme
+
+Le script exécutè sans erreurs va faire les étapes suivantes:
+1. établir une liste des distribution dans le répertoire [distrib](https://github.com/Ricain/ipexpress/wiki/distrib)
+2. établir une liste des fichiers à monter en lisant les fichiers `param.json` de chaque distribution
+3. appelle la commande `mount -o loop` pour chaque distribution dans le répertoire [mounted](https://github.com/Ricain/ipexpress/tree/master/nfs/mounted)
+
+## Erreurs
+
+En cas d’erreurs et après avoir versifié que le script avez bien les privilèges root, verifiez que l'attribue `image` dans les fichiers `param.json` contienne le bon nom de l'image correspondant à la distribution. Il est donc fort probable que vous ayez mal installé une distribution ([installer une distribution](https://github.com/Ricain/ipexpress/wiki/Ajouter-supprimer-une-distribution)) ou que l'image soit corrompue.
+
+*NOTE: en aucun cas une erreur sur le montage d'une distribution arrête le montage des autres.*
 
 

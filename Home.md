@@ -1,4 +1,4 @@
-Welcome to the ipexpress wiki!
+Welcome to the IPEXpress wiki!
 
 ## Tutoriels 
 

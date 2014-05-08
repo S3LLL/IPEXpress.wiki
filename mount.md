@@ -4,6 +4,8 @@ Page de manuel pour le script [mount](https://github.com/Ricain/ipexpress/blob/m
 
 Ce script python sert à monter les différentes distributions disponible dans le répertoire [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) et à les rendre accessible par NFS (Network File System).
 
+Voir [umount](https://github.com/Ricain/ipexpress/wiki/umount) pour le résultat inverse.
+
 ## Syntaxe
 
 Ce script ne prend aucun argument, simplement:
@@ -15,8 +17,6 @@ Ce script ne prend aucun argument, simplement:
 ## Résultat
 
 Une fois cette commande exécuté les images (iso) des différentes distributions situé dans [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) seront monté dans le répertoire `nfs/mounted`. Chacun de ces répertoire sera configuré pour être accessible sur le réseau et le serveur NFS sera redémarré.
-
-Voir [umount](https://github.com/Ricain/ipexpress/wiki/umount) pour le résultat inverse.
 
 ## Algorithme
 

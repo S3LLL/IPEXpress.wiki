@@ -28,7 +28,7 @@ Le script exécutè sans erreurs va faire les étapes suivantes:
 
 ## Erreurs
 
-En cas d’erreurs et après avoir versifié que le script avez bien les privilèges root ou **que le script n'a pas déjà été appelé** (dans ce cas, malgré les erreurs, rien ne se passe), vérifiez que l'attribue `image` dans les fichiers `param.json` contienne le bon nom de l'image correspondant à la distribution. Il est donc fort probable que vous ayez mal installé une distribution ([installer une distribution](https://github.com/Ricain/ipexpress/wiki/Ajouter-supprimer-une-distribution)) ou que l'image soit corrompue.
+En cas d’erreurs et après avoir vérifié que le script avez bien les privilèges root ou **que le script n'a pas déjà été appelé** (dans ce cas, malgré les erreurs, rien ne se passe), vérifiez que l'attribue `image` dans les fichiers `param.json` dans `distrib` contiennent le bon nom de l'image correspondant à la distribution. Il est donc fort probable que vous ayez mal installé une distribution ([installer une distribution](https://github.com/Ricain/ipexpress/wiki/Ajouter-supprimer-une-distribution)) ou que l'image soit corrompue.
 
 *NOTE: en aucun cas une erreur sur le montage d'une distribution arrête le montage des autres.*
 

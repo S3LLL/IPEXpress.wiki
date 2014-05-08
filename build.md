@@ -32,11 +32,11 @@ Le script se déroule en cinq étapes:
 
 Liste des erreurs possible par code d’erreurs
 
-### 1
+#### 1
 
 Arguments manquant, voir la [rubrique syntaxe](https://github.com/Ricain/ipexpress/wiki/build#syntaxe) pour plus d'aide.
 
-### 2
+#### 2
 
 La valeur du premier argument n'est pas bonne. Cet argument peut prendre que deux valeur:
 
@@ -45,23 +45,23 @@ La valeur du premier argument n'est pas bonne. Cet argument peut prendre que deu
 
 Voir la [rubrique syntaxe](https://github.com/Ricain/ipexpress/wiki/build#syntaxe) pour plus d'aide.
 
-### 3
+#### 3
 
 Le fichier indiqué comme média dans le deuxième argument n'a pas été trouvé par le script. Vérifier le chemin du fichier et vérifier si le média est bien branché.
 
-### 4
+#### 4
 
 Lecture du ficher [settings.json](https://github.com/Ricain/ipexpress/blob/master/settings.json) impossible. Vérifier les droits du fichier et vérifier si celui si est bien présent.
 
-### 5
+#### 5
 
 Probleme lors de la création du fichier `embed.ipxe`. Cela peut être du à des problème de droit ou tout simplement parce que le fichier [settings.json](https://github.com/Ricain/ipexpress/blob/master/settings.json) ne contient pas l’élément `web-server`.
 
-### 6 et 7
+#### 6 et 7
 
 Probleme lors de la compilation. 6 si la compilation renvoie un code d’erreur. 7 si l'erreur est renvoyer par une exception. Dans les deux cas l'image (si elle a été crée) est corrompue. 
 
-### 10
+#### 10
 
 Simplement un `ctrl+c`.
 

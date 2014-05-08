@@ -16,6 +16,8 @@ Ce script ne prend aucun argument, simplement:
 
 Une fois cette commande exécuté les images (iso) des différentes distributions situé dans [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) seront monté dans le répertoire `nfs/mounted`. Chacun de ces répertoire sera configuré pour être accessible sur le réseau et le serveur NFS sera redémarré.
 
+Voir [umount](https://github.com/Ricain/ipexpress/wiki/umount) pour le résultat inverse.
+
 ## Algorithme
 
 Le script exécutè sans erreurs va faire les étapes suivantes:

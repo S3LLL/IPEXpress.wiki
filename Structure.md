@@ -29,3 +29,13 @@ Ce dernier est accessible directement à l'adresse [http://localhost/ipexpress](
 Comme son nom l'indique, il s'agit du cœur du projet. Dans ce répertoire, on trouve les fichier PHP qui vont générer les scripts iPXE pour les envoyer à la machine client. Ainsi en fonction de la mention `boot_ordi` dans la [base de donnée](https://github.com/S3LLL/IPEXpress/wiki/Installation), le PHP va créer les instructions permettant d'afficher un menu au client, ou d’afficher un menu dans le tableau de bord à l'administrateur, ou encore de démarrer directement sur un système d'exploitation.
 
 Si on machine démarre pour la première fois, le PHP va l'enregistrer dans la base de donnée et lui renvoyé l'action par défaut. Celle ci est définie dans le [fichier de configuration](https://github.com/S3LLL/IPEXpress/wiki/Installation#3-cr%C3%A9er-un-le-fichier-de-configuration) sous la mention `default-boot`. Pour plus d'information, sur les valeur possible pour cette mention voir la [base de donnée](https://github.com/S3LLL/IPEXpress/wiki/Mod%C3%A8le-de-donn%C3%A9es#base-de-donn%C3%A9e).
+
+## boot
+
+Le répertoire boot contient en module l'application iPXE. C'est dans ce répertoire que l'on va construire les images bootable et les mettre copier sur un disque amovible.
+
+Pour plus d'information, voir la commande [build](https://github.com/S3LLL/IPEXpress/wiki/build) qui se situe dans ce répertoire.
+
+## nfs
+
+Le dossier nfs contient par défaut au sous répertoire vide nommé `mounted` ainsi que deux scripts [mount](https://github.com/S3LLL/IPEXpress/wiki/mount) (monter) et [umount](https://github.com/S3LLL/IPEXpress/wiki/umount) (démonter). Les noms de ces derniers fichiers rendent le fonctionnement trivial. En effet [mount](https://github.com/S3LLL/IPEXpress/wiki/mount) va monter les images des distribution situé dans `distrib` dans le répertoire `mounted` et [umount](https://github.com/S3LLL/IPEXpress/wiki/umount) les démonter. Les scripts éditent également le fichier `/etc/exports` afin de rendre `mounted` accessible par NFS. Pour plus de détails, ce référer à la documentation des deux commandes. 

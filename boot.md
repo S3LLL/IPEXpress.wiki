@@ -1,1 +1,0 @@
-Wiki de répertoire [boot](https://github.com/Ricain/ipexpress/tree/master/boot).

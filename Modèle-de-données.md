@@ -1,1 +1,17 @@
-Les données de l'application sont stocké à deux endroit, le premier est le répertoire `distrib` en effet, c'est le dossier dans le quelle l'administrateur va placer les différent système disponible. Pour plus de détail sur comment ajout un système, suivre [ce tutoriel](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-supprimer-une-distribution). Il y a également une base de donnée, mais celle ci ne comporte qu'une seul table ordinateur. Elle permet de les mémoriser avec leur adresse MAC afin de pouvoir définir une action individuelle à chaque machine.
+# Distribution
+
+Les distributions disponible sont considéré comme des données de l'application. En effet celle ci ne sont pas exécuté mais transmit aux clients.
+
+Chaque système d'exploitation possède un répertoire dans le dossier `distrib`. Avoir isolé ce répertoire au même niveau que les répertoires `web` ou `nfs` permet de le rendre accessible par toute l'application. Cependant les noyaux Linux sont envoyé au client par HTTP mais ne sont pas présent dans le répertoire web. C'est pour ça que dans ce dernier on trouve un fichier `dump.php` qui permet de transférer uniquement les noyaux et les initrd de chaque distribution.
+
+[Instruction d'ajout d'une distribution](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-une-distribution)
+
+## Initrd
+
+Le fichier initrd et une image contenant un système minimal mais indispensable au démarrage du noyau. Il permet par la suite de charger le système central. De se fait il accompagne toujours le noyau. On peut trouver ces deux fichiers dans la racine du système ou dans le répertoire `/boot`. Contrairement au noyau, ce dernier change rarement de nom.
+
+# Base de donnée
+
+La base de donnée utilisé pour cette application est composé d'une seul table:
+
+![MCD](https://raw.githubusercontent.com/S3LLL/IPEXpress/master/dev/wikimg/ordi.jpg)

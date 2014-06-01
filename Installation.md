@@ -14,21 +14,25 @@ Il es possible d'installer l'application avec des serveurs web et NFS différent
 
 # Installation automatique
 
-1. cloner le projet:
+**1. cloner le projet:**
 
 ```
-$ cd /opt
+# cd /opt
 # git clone --recursive https://github.com/S3LLL/IPEXpress
 ```
 
-**note:** si le répertoire `/opt` n'existe pas, veillez le créer.
+**Note:** si le répertoire `/opt` n'existe pas, veillez le créer.
 
-2. lancer le script d'installation:
+**2. lancer le script d'installation:**
 
 ```
 # /opt/IPEXpress/install
 ```
+et suivre les instructions à l'écran.
+
+**Note:** il est important d’exécuter le script avec les privilèges administrateur.
 
 Dans un premier temps le script va vérifier la présence de `nfs-kernel-server` et de `apache2`. Si ce n'est pas le cas et après vous être assurez de bien avoir installé les dépendances (voir ci dessus), arrêtez le script avec `crtl+c` suivre les instruction pour une installation manuelle.
+
 
 # Installation manuelle

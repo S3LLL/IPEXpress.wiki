@@ -2,14 +2,14 @@ Page de manuel pour l’exécutable [build](https://github.com/Ricain/ipexpress/
 
 ## Usage
 
-Ce script python sert a construire les images bootables et a les copier sur un média éjectable (ex: clé USB)
+Ce script python sert à construire les images bootables et à les copier sur un média éjectable (ex: clé USB)
 
 ## Syntaxe
 
 `$ build cd|usb [path]`
 
-- Le premier argument est obligatoire et peut prendre que deux valeurs: `cd` ou `usb`. Il indique à la commande pour quelle type de support on crée l'image
-- Le deuxième argument est le chemin du média dans le quel on veut copier l'image crée, exemple `/dev/sdb`. Cet argument est optionnelle: si il n'est pas précisé, le script ne copiera rien.
+- Le premier argument est obligatoire et peut prendre que deux valeurs: `cd` ou `usb`. Il indique à la commande pour quel type de support, on crée l'image
+- Le deuxième argument est le chemin du média dans lequel on veut copier l'image créée, exemple `/dev/sdb`. Cet argument est optionnel: s'il n'est pas précisé, le script ne copiera rien.
 
 ## Résultat
 
@@ -30,15 +30,15 @@ Le script se déroule en cinq étapes:
 
 ## Erreurs
 
-Liste des erreurs possible par code d’erreurs
+Liste des erreurs possibles par code d’erreurs
 
 #### 1
 
-Arguments manquant, voir la [rubrique syntaxe](https://github.com/Ricain/ipexpress/wiki/build#syntaxe) pour plus d'aide.
+Arguments manquants, voir la [rubrique syntaxe](https://github.com/Ricain/ipexpress/wiki/build#syntaxe) pour plus d'aide.
 
 #### 2
 
-La valeur du premier argument n'est pas bonne. Cet argument peut prendre que deux valeur:
+La valeur du premier argument n'est pas bonne. Cet argument peut prendre que deux valeurs:
 
 - cd
 - usb
@@ -55,11 +55,11 @@ Lecture du ficher [settings.json](https://github.com/Ricain/ipexpress/blob/maste
 
 #### 5
 
-Probleme lors de la création du fichier `embed.ipxe`. Cela peut être du à des problème de droit ou tout simplement parce que le fichier [settings.json](https://github.com/Ricain/ipexpress/blob/master/settings.json) ne contient pas l’élément `web-server`.
+Probleme lors de la création du fichier `embed.ipxe`. Cela peut être dû à des problème de droit ou tout simplement parce que le fichier [settings.json](https://github.com/Ricain/ipexpress/blob/master/settings.json) ne contient pas l’élément `web-server`.
 
 #### 6 et 7
 
-Probleme lors de la compilation. 6 si la compilation renvoie un code d’erreur. 7 si l'erreur est renvoyer par une exception. Dans les deux cas l'image (si elle a été crée) est corrompue. 
+Problème lors de la compilation. 6 si la compilation renvoie un code d’erreur. 7 si l'erreur est renvoyée par une exception. Dans les deux cas l'image (si elle a été crée) est corrompue. 
 
 #### 10
 
@@ -67,4 +67,4 @@ Simplement un `ctrl+c`.
 
 ## Note
 
-Pour rendre une clé USB bootable, il faut copier l'image vers elle même et non une de ses partition: `/dev/sdb` et non `/dev/sdb1`. Pour plus de documentation sur la compilation voir [compilation de iPXE](http://ipxe.org/download#choosing_what_to_build)
+Pour rendre une clé USB bootable, il faut copier l'image vers elle même et non vers une de ses partitions: `/dev/sdb` et non `/dev/sdb1`. Pour plus de documentation sur la compilation voir [compilation de iPXE](http://ipxe.org/download#choosing_what_to_build)

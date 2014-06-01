@@ -2,7 +2,7 @@ Sur cette page nous allons voir comment installer l'application.
 
 # Dépendance
 
-Avant de lancer l'installation, assurez vous de bien avoir les élément suivant installé:
+Avant de lancer l'installation, assurez vous de bien avoir les éléments suivant installé:
 
 - git (`# apt-get install git`)
 - apache2 avec MySQL (`# apt-get install apache2 mysql-server php5 php5-mysql`, pour plus d'info voir ce [tutoriel](https://www.digitalocean.com/community/articles/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian))

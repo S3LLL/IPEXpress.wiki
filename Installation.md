@@ -95,7 +95,7 @@ Copier coller le texte suivant en remplaçant les lettre capital par la bonne va
 
 `NOM_DE_DOMAINE` correspond à l'adresse sur le réseau de la machine, par exemple: `entreprise.org`. Si le serveur web n'est pas sur la même machine que le serveur NFS, mettre respectivement l’adresse des deux machines.
 
-`IPEX_MOT_DE_PASSE` correspond au mot de passe de l'utilisateur de la base de donnée que l'on a crée précédemment.
+`IPEX_MOT_DE_PASSE` correspond au mot de passe de l'utilisateur de la base de donnée que l'on a crée précédemment à l'étape 2.
 
 #### 4. crée un raccourci apache:
 

@@ -1,1 +1,0 @@
-Wiki du répertoire [nfs](https://github.com/Ricain/ipexpress/tree/master/nfs).

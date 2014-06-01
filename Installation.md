@@ -14,7 +14,7 @@ Il es possible d'installer l'application avec des serveurs web et NFS différent
 
 # Installation automatique
 
-**1. cloner le projet:**
+#### 1. cloner le projet:
 
 Ouvrir un terminal et entrer les commandes suivante:
 ```
@@ -24,7 +24,7 @@ Ouvrir un terminal et entrer les commandes suivante:
 
 Si le répertoire `/opt` n'existe pas, veillez le créer.
 
-**2. lancer le script d'installation:**
+#### 2. lancer le script d'installation:
 
 ```
 # /opt/IPEXpress/install
@@ -38,7 +38,7 @@ Dans un premier temps le script va vérifier la présence de `nfs-kernel-server`
 
 # Installation manuelle
 
-**1. cloner le projet:**
+#### 1. cloner le projet:
 
 Ouvrir un terminal et entrer les commandes suivante:
 ```
@@ -48,7 +48,7 @@ Ouvrir un terminal et entrer les commandes suivante:
 
 Si le répertoire `/opt` n'existe pas, veillez le créer.
 
-**3. créer un le fichier de configuration:**
+#### 3. créer un le fichier de configuration:**
 
 Créer le répertoire `/etc/ipexpress` et y placer le fichier de configuration situé dans `dev`: 
 
@@ -86,7 +86,7 @@ Copier coller le texte suivant en remplaçant les lettre capital par la bonne va
 
 `IPEX_MOT_DE_PASSE` correspond au mot de passe de l'utilisateur de la base de donnée que l'on a crée précédemment.
 
-**4. crée un raccourci apache**
+#### 4. crée un raccourci apache
 
 Copier le fichier de configuration d'apache situé dans le répertoire `dev` et le placer dans `/etc/ipexpress`. Créez un lin symbolique de ce fichier vers /etc/apache2/conf.d/ et ouvrez le:
 
@@ -95,7 +95,9 @@ Copier le fichier de configuration d'apache situé dans le répertoire `dev` et 
 # ln -s  /etc/ipexpress/apache2.conf /etc/apache2/conf.d/ipexpress.conf
 # vim /etc/ipexpress/apache2.conf
 ```
-Remplacez chaque `##path##` par `/opt/IPEXpress` puis forcez apache2 à recharger les fichier de configuration.
+Remplacez chaque `##path##` par `/opt/IPEXpress` puis forcez apache2 à recharger les fichiers de configuration.
 ```
 # service apache2 reload
 ```
+
+#### 5. crée un utilisateur pour le tableau de bord

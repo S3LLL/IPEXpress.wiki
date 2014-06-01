@@ -1,0 +1,1 @@
+detail de la structure du projet

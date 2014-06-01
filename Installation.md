@@ -16,12 +16,13 @@ Il es possible d'installer l'application avec des serveurs web et NFS différent
 
 **1. cloner le projet:**
 
+Ouvrir un terminal et entrer les commandes suivante:
 ```
 # cd /opt
 # git clone --recursive https://github.com/S3LLL/IPEXpress
 ```
 
-**Note:** si le répertoire `/opt` n'existe pas, veillez le créer.
+Si le répertoire `/opt` n'existe pas, veillez le créer.
 
 **2. lancer le script d'installation:**
 

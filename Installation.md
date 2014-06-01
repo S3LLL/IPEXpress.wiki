@@ -5,7 +5,7 @@ Sur cette page nous allons voir comment installer l'application.
 Avant de lancer l'installation, assurez vous de bien avoir les élément suivant installé:
 
 - git (`# apt-get install git`)
-- apache2 avec MySQL ([tutoriel](https://www.digitalocean.com/community/articles/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian))
+- apache2 avec MySQL (`apt-get install apache2 mysql-server php5 php5-mysql`, pour plus d'info voir ce [tutoriel](https://www.digitalocean.com/community/articles/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian))
 - nfs-kernel-server (`# apt-get install nfs-kernel-server`)
 
 Une fois ces élément sur votre ordinateur, on peut se lancer dans la procédure d'installation.

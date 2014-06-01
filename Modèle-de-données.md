@@ -24,4 +24,4 @@ Cette base de donnée permet de définir une action propre à chaque machine. Ce
 
 `os_ordi` contient le système courant de la machine sinon la mention `undefined`.
 
-Il est important de noter que toute les information concernant une machine sont vérifié uniquement au moment indiqué par `last_update_ordi`.
+Il est important de noter que toute les information concernant une machine (son IP, masque réseau, OS...) sont vérifié uniquement au moment indiqué par `last_update_ordi`.

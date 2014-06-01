@@ -2,29 +2,17 @@ Welcome to the IPEXpress wiki!
 
 ## Tutoriels 
 
-[Instructions d'installation](https://github.com/Ricain/ipexpress/wiki/Installation)
+[Instructions d'installation](https://github.com/S3LLL/IPEXpress/wiki/Installation)
 
-[Ajouter/Supprimer une distribution](https://github.com/Ricain/ipexpress/wiki/Ajouter-supprimer-une-distribution)
+[Ajouter/Supprimer une distribution](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-une-distribution)
 
-## Structures
+## Développement
 
-![arborescence](https://raw.githubusercontent.com/S3LLL/IPEXpress/master/dev/wikimg/structure.jpg)
+Dans cette section décrirons certaine partie de l’application afin de faciliter les mise à jour du code.
 
-La racines du projet est composé des répertoire suivant:
-- [boot](https://github.com/Ricain/ipexpress/wiki/boot) répertoire réserve à la construction des images bootables.
-- [distrib](https://github.com/Ricain/ipexpress/wiki/distrib) répertoire contenant les distribution disponible.
-- [nfs](https://github.com/Ricain/ipexpress/tree/master/nfs) répertoire contenant les éléments du serveur NFS (Network File System).
-- [web](https://github.com/Ricain/ipexpress/tree/master/web) répertoire contenant les élément du serveur web.
+[Modèle de données](https://github.com/S3LLL/IPEXpress/wiki/Mod%C3%A8le-de-donn%C3%A9es)
 
-#### Données
-
-Les données de l'application sont stocké à deux endroit, le premier est le répertoire `distrib` en effet, c'est le dossier dans le quelle l'administrateur va placer les différent système disponible. Pour plus de détail sur comment ajout un système, suivre [ce tutoriel](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-supprimer-une-distribution). Il y a également une base de donnée, mais celle ci ne comporte qu'une seul table ordinateur. Elle permet de les mémoriser avec leur adresse MAC afin de pouvoir définir une action individuelle à chaque machine.
-
-#### Tableau de bord
-
-Le tableau de bord permet de 
-
-#### Le coeur de l'application
+[Structure](https://github.com/S3LLL/IPEXpress/wiki/Structure)
 
 
 ## Scripts

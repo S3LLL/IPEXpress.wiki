@@ -39,3 +39,7 @@ Pour plus d'information, voir la commande [build](https://github.com/S3LLL/IPEXp
 ## nfs
 
 Le dossier nfs contient par défaut au sous répertoire vide nommé `mounted` ainsi que deux scripts [mount](https://github.com/S3LLL/IPEXpress/wiki/mount) (monter) et [umount](https://github.com/S3LLL/IPEXpress/wiki/umount) (démonter). Les noms de ces derniers fichiers rendent le fonctionnement trivial. En effet [mount](https://github.com/S3LLL/IPEXpress/wiki/mount) va monter les images des distribution situé dans `distrib` dans le répertoire `mounted` et [umount](https://github.com/S3LLL/IPEXpress/wiki/umount) les démonter. Les scripts éditent également le fichier `/etc/exports` afin de rendre `mounted` accessible par NFS. Pour plus de détails, ce référer à la documentation des deux commandes. 
+
+## distrib
+
+Ce répertoire contient des donnée de l'application, voir la page [modèle de donnée](https://github.com/S3LLL/IPEXpress/wiki/Mod%C3%A8le-de-donn%C3%A9es).

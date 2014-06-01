@@ -6,6 +6,8 @@ Welcome to the IPEXpress wiki!
 
 [Ajouter/Supprimer une distribution](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-une-distribution)
 
+[Utiliser le tableau de bord](https://github.com/S3LLL/IPEXpress/wiki/Tableau-de-bord)
+
 ## Développement
 
 Dans cette section décrirons certaine partie de l’application afin de faciliter les mise à jour du code.

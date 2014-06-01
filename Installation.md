@@ -37,3 +37,65 @@ Dans un premier temps le script va vérifier la présence de `nfs-kernel-server`
 
 
 # Installation manuelle
+
+**1. cloner le projet:**
+
+Ouvrir un terminal et entrer les commandes suivante:
+```
+# cd /opt
+# git clone --recursive https://github.com/S3LLL/IPEXpress
+```
+
+Si le répertoire `/opt` n'existe pas, veillez le créer.
+
+**3. créer un le fichier de configuration:**
+
+Créer le répertoire `/etc/ipexpress` et y placer le fichier de configuration situé dans `dev`: 
+
+```
+# mkdir /etc/ipexpress
+# cp /opt/IPEXpress/dev/settings.sample.json /etc/ipexpress/settings.json
+```
+
+Une fois ce fichier en place, éditer le avec votre éditeur de texte preféré. Par exemple Vim:
+
+```
+# vim /etc/ipexpress/settings.json
+```
+
+Copier coller le texte suivant en remplaçant les lettre capital par la bonne valeur:
+
+```
+{
+    "web-server" : "NOM_DE_DOMAINE",
+    "path" : "/opt/IPEXpress/",
+    "nfs-server" : "NOM_DE_DOMAINE",
+    "nfs-server-name" : "nfs-kernel-server",
+    "default-boot" : "user",
+    "db" : {
+        "user"   : "ipex",
+        "pass"   : "IPEX_MOT_DE_PASSE",
+        "server" : "localhost",
+        "port"   : 3306,
+        "name"   : "ipexpress"
+    }
+}
+```
+
+`NOM_DE_DOMAINE` correspond à l'adresse sur le réseau de la machine, par exemple: `entreprise.org`. Si le serveur web n'est pas sur la même machine que le serveur NFS, mettre respectivement l’adresse des deux machines.
+
+`IPEX_MOT_DE_PASSE` correspond au mot de passe de l'utilisateur de la base de donnée que l'on a crée précédemment.
+
+**4. crée un raccourci apache**
+
+Copier le fichier de configuration d'apache situé dans le répertoire `dev` et le placer dans `/etc/ipexpress`. Créez un lin symbolique de ce fichier vers /etc/apache2/conf.d/ et ouvrez le:
+
+```
+# cp /opt/apache2.sample.conf /etc/ipexpress/apache2.conf
+# ln -s  /etc/ipexpress/apache2.conf /etc/apache2/conf.d/ipexpress.conf
+# vim /etc/ipexpress/apache2.conf
+```
+Remplacez chaque `##path##` par `/opt/IPEXpress` puis forcez apache2 à recharger les fichier de configuration.
+```
+# service apache2 reload
+```

@@ -71,6 +71,9 @@ Après avoir créé le fichier avec la commande ci-dessus et l'avoir ouvert, pla
 - `kernel` et `initrd` correspondent respectivement au noyau et au initrd.
 - `args` correspond au arguments passé au noyau au moment de son démarrage, on peut les trouver dans les précédent fichier `isolinux.cfg` ou `grub.cfg`...   
 
+Ainsi, on obtient l'architecture suivante pour notre exemple:
+![architecture Tux Linux](https://raw.githubusercontent.com/S3LLL/IPEXpress/master/dev/wikimg/tuxl.jpg)
+
 Après fini d'exploiter le contenu de l’image bootable, pensez bien à démonter le fichier:
 ```
 # umount ~/tuxl

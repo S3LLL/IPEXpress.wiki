@@ -16,14 +16,14 @@ Ce script ne prend aucun argument, simplement:
 
 ## Résultat
 
-Un fois la commande exécuté correctement, les les dossier des distributions dans `mounted` sont démonté et supprimé. Le fichier `/etc/exports` sera purgé des configurations concernant les distributions précédemment démontés et le serveur NFS sera redémarrer.
+Un fois la commande exécutée correctement, les dossiers des distributions dans `mounted` sont démontés et supprimés. Le fichier `/etc/exports` sera purgé des configurations concernant les distributions précédemment démontées et le serveur NFS sera redémarré.
 
 ## Algorithme
 
-Le script va parcourir le dossier `nfs/mounted` et pour chaque répertoire trouvé va:
+Le script va parcourir le dossier `nfs/mounted` et pour chaque répertoire trouvé, va:
 
 1. appeler la commande `umount -l`
 2. supprimer le répertoire
 3. supprimer son inscription dans le fichier `/etc/exports`
 
-Une fois ces étapes effectué le serveur NFS est redémarré.
+Une fois ces étapes effectuées, le serveur NFS est redémarré.

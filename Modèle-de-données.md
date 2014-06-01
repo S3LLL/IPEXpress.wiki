@@ -18,9 +18,9 @@ La base de donnée utilisé pour cette application est composé d'une seul table
 
 Cette base de donnée permet de définir une action propre à chaque machine. Celle ci est mémorisé par son adresse MAC. Ainsi `boot_ordi` prend comme valeur le nom d'un système ou une des deux mentions `user` et `admin`:
 
-- `admin` au moment du démarrage de la machine l'administrateur va choisir le système
-- `user` au moment du démarrage de la machine l'utilisateur va choisir le système
-- sinon la machine va démarrer sur le système correspondant au nom indiqué
+- `admin`: au moment du démarrage de la machine, l'administrateur va choisir le système.
+- `user`: au moment du démarrage de la machine, l'utilisateur va choisir le système.
+- sinon la machine va démarrer sur le système correspondant au nom indiqué.
 
 `os_ordi` contient le système courant de la machine sinon la mention `undefined`.
 

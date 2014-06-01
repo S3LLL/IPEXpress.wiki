@@ -22,7 +22,7 @@ Le fichier `distrib.php` ([source](https://github.com/S3LLL/IPEXpress/blob/maste
 
 Dans ce répertoire on trouve les fichiers qui correspondent au tableau de bord. Ce dernier est essentiellement fait avec de l'AJAX (JavaScript). C'est également la seule interface dédiée à l'administrateur que l'on peut trouver.
 
-Ce dernier est accessible directement à l'adresse [http://localhost/ipexpress](http://localhost/ipexpress/dashboard) si l'[installation](https://github.com/S3LLL/IPEXpress/wiki/Installation) a été fait effectué correctement.
+Ce dernier est accessible directement à l'adresse [http://localhost/ipexpress](http://localhost/ipexpress/dashboard) si l'[installation](https://github.com/S3LLL/IPEXpress/wiki/Installation) a été effectuée correctement.
 
 ### core
 

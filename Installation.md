@@ -118,3 +118,11 @@ Lancez la commande ci-dessous et entrez le mot de passe de votre choix:
 # htpasswd -c /etc/ipexpress/admin.pass admin
 ```
 Ainsi le l'utilisateur `admin` a été crée avec votre mot de passe.
+
+#### 6. ajouter les scripts comme commandes (optionnel)
+
+Exécuter la ligne suivante:
+```
+# echo "PATH=$PATH:/opt/IPEXpress/bin" >> ~/.bashrc
+```
+Les changements seront effectif à l'ouverture du prochain terminal.

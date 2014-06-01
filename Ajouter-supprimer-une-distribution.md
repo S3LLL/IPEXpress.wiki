@@ -84,7 +84,7 @@ Après avoir effectué toute ces étape, exécutez la commande ci dessous:
 # ipex-mount
 ```
 
-Cette commande va générer une erreure pour chaque distribution déjà monté, mais va faire le travail pour les distribution non monté.
+[ipex-mount](https://github.com/S3LLL/IPEXpress/wiki/mount) va générer une erreure pour chaque distribution déjà monté, mais va faire le travail pour les distribution non monté. 
 
 **Note:** le chemin de cet exécutable est `/opt/IPEXpress/bin/ipex-mount` dans la cas ou le chemin n'a pas été rajouté à la variable `$PATH`.
 
@@ -96,6 +96,8 @@ Pour supprimer, il s'agit juste de supprimer et démonter le répertoire au nom 
 # ipex-umount
 # rm -rf /opt/IPEXpress/distrib/NOM_DISTRIB
 ```
+Voir [ipex-umount](https://github.com/S3LLL/IPEXpress/wiki/umount) pour plus de documentation.
+
 Pour que les autres distributions reste accessible, pensez bien à les remonter:
 
 ```

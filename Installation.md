@@ -5,7 +5,7 @@ Sur cette page nous allons voir comment installer l'application.
 Avant de lancer l'installation, assurez vous de bien avoir les élément suivant installé:
 
 - git (`# apt-get install git`)
-- apache2 ([tutoriel](https://www.digitalocean.com/community/articles/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian))
+- apache2 avec MySQL ([tutoriel](https://www.digitalocean.com/community/articles/how-to-install-linux-apache-mysql-php-lamp-stack-on-debian))
 - nfs-kernel-server (`# apt-get install nfs-kernel-server`)
 
 Une fois ces élément sur votre ordinateur, on peut se lancer dans la procédure d'installation.
@@ -48,7 +48,18 @@ Ouvrir un terminal et entrer les commandes suivante:
 
 Si le répertoire `/opt` n'existe pas, veillez le créer.
 
-#### 3. créer un le fichier de configuration:**
+#### 2. créer la base de donnée:
+
+Tout d’abord créez un utilisateur MySQL puis importez le fichier SQL de l'application pour créer la base de donnée.
+```
+# mysql -u root -p -e "grant all on ipexpress.* to 'ipex'@localhost identified by 'MOT_DE_PASSE'"
+# mysql -u root -p < /opt/IPEXpress/dev/db.sql
+```
+Remplacez `MOT_DE_PASSE` par votre propre mot de passe.
+
+**Note:** ces commandes vont vous demander le mot de passe root MySQL et non du système.
+
+#### 3. créer un le fichier de configuration:
 
 Créer le répertoire `/etc/ipexpress` et y placer le fichier de configuration situé dans `dev`: 
 
@@ -86,7 +97,7 @@ Copier coller le texte suivant en remplaçant les lettre capital par la bonne va
 
 `IPEX_MOT_DE_PASSE` correspond au mot de passe de l'utilisateur de la base de donnée que l'on a crée précédemment.
 
-#### 4. crée un raccourci apache
+#### 4. crée un raccourci apache:
 
 Copier le fichier de configuration d'apache situé dans le répertoire `dev` et le placer dans `/etc/ipexpress`. Créez un lin symbolique de ce fichier vers /etc/apache2/conf.d/ et ouvrez le:
 
@@ -100,4 +111,10 @@ Remplacez chaque `##path##` par `/opt/IPEXpress` puis forcez apache2 à recharge
 # service apache2 reload
 ```
 
-#### 5. crée un utilisateur pour le tableau de bord
+#### 5. crée un utilisateur pour le tableau de bord:
+
+Lancez la commande ci-dessous et entrez le mot de passe de votre choix:
+```
+# htpasswd -c /etc/ipexpress/admin.pass admin
+```
+Ainsi le l'utilisateur `admin` a été crée avec votre mot de passe.

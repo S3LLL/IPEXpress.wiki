@@ -1,8 +1,18 @@
-#Intégration avec docker
+#Dépendances
+
+Vous devez bien sûr installer docker et faire tourner son daemon : 
+
+    sudo apt-get install docker.io
+
+ainsi que : 
+
+    systemctl start docker
+
+>Notons que nous utilisons l'init systemd et que certaines des commandes cités ne fonctionnerons pas avec upstart vous devez donc avoir une version d'ubuntu ou de debian compatible systemd telle que ubuntu 15.04 ou ultérieure.
 
 Le projet peux être intégré avec docker de manière simple. Toute fois, il existe deux solutions possibles :
 
-####L'installation automatique : 
+#L'installation automatique : 
 
 Il suffit simplement de télécharger et de démarrer le conteneur docker : 
 
@@ -46,7 +56,7 @@ Maintenant que c'est fait vous allez pouvoir démarrer votre conteneur grâce à
 
      docker run -it -p 80:80 -p 2049:2049 -p 2049:2049/udp -p 111:111 -p 111:111/udp p 4000:4000 -p 4000:4000/udp -p 4001:4001/udp -p 4001:4001 -p 4002:4002/udp -p 4002:4002 -p 4003:4003/udp -p 4003:4003 --privileged kwidz/ipexpress bash
 
-####Explications : 
+#Explications : 
 
 les options -i, -t, --privileged, et -p servent respectivement à : 
 

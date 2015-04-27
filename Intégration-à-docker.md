@@ -83,7 +83,7 @@ vous trouverez l'id du conteneur dans le prompt de ce conteneur ou encore en ex�
 
 #La création manuelle du conteneur : 
 
-Vous devez suivre toute la procédure précédente mais en démarrant ubuntu au lieu de kwidz/ipexpress : 
+Vous devez suivre toute la procédure précédente mais en démarrant une image minimale d'Ubuntu au lieu de l'image kwidz/ipexpress : 
 
     docker pull ubuntu
 

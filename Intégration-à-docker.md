@@ -56,7 +56,7 @@ Maintenant que c'est fait vous allez pouvoir démarrer votre conteneur grâce à
 
      docker run -it -p 80:80 -p 2049:2049 -p 2049:2049/udp -p 111:111 -p 111:111/udp p 4000:4000 -p 4000:4000/udp -p 4001:4001/udp -p 4001:4001 -p 4002:4002/udp -p 4002:4002 -p 4003:4003/udp -p 4003:4003 --privileged kwidz/ipexpress bash
 
-#Explications : 
+####Explications : 
 
 les options -i, -t, --privileged, et -p servent respectivement à : 
 
@@ -81,7 +81,7 @@ vous trouverez l'id du conteneur dans le prompt de ce conteneur ou encore en ex�
     
     docker ps
 
-####La création manuelle du conteneur : 
+#La création manuelle du conteneur : 
 
 Vous devez suivre toute la procédure précédente mais en démarrant ubuntu au lieu de kwidz/ipexpress : 
 

@@ -91,4 +91,4 @@ et
 
     docker run -it -p 80:80 -p 2049:2049 -p 2049:2049/udp -p 111:111 -p 111:111/udp p 4000:4000 -p 4000:4000/udp -p 4001:4001/udp -p 4001:4001 -p 4002:4002/udp -p 4002:4002 -p 4003:4003/udp -p 4003:4003 --privileged ubuntu bash
 
-Vous devrez ensuite suivre la procédure d'installation d'ipexpress classique ([installer ipexpress](https://github.com/S3LLL/IPEXpress/wiki/Installation))
+Vous devrez ensuite suivre la procédure d'installation d'ipexpress classique ([installer ipexpress](https://github.com/S3LLL/IPEXpress/wiki/Installation)) et ensuite l'installer à l'intérieur de votre conteneur.

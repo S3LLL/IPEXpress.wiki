@@ -7,6 +7,7 @@ Bienvenue sur la documentation de IPEXpress!
 [Ajouter/Supprimer une distribution](https://github.com/S3LLL/IPEXpress/wiki/Ajouter-une-distribution)
 
 [Utiliser le tableau de bord](https://github.com/S3LLL/IPEXpress/wiki/Tableau-de-bord)
+
 [Intégration à docker](https://github.com/S3LLL/IPEXpress/wiki/Int%C3%A9gration-%C3%A0-docker)
 ## Développement
 

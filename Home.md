@@ -23,3 +23,5 @@ Dans cette section décrirons certaine partie de l’application afin de facilit
 - [build](https://github.com/Ricain/ipexpress/wiki/build) construction des images bootables
 - [mount](https://github.com/Ricain/ipexpress/wiki/mount) monter les images des distributions
 - [umount](https://github.com/Ricain/ipexpress/wiki/umount) démonter les images des distribution
+
+## Technologies

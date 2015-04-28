@@ -26,7 +26,7 @@ Le script se déroule en cinq étapes:
 2. récupération des paramètres généraux
 3. création du script `embed.ipxe`
 4. compilation de l'image bootable
-5. (optionnelle) copie de l'image dans un média
+5. (optionnelle) copie de l'image dans un média avec la commande dd
 
 ## Erreurs
 

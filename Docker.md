@@ -93,7 +93,7 @@ Commande utilisée pour donner l’accès à un répertoire de votre machine hô
 
     VOLUME "dir1", "dir2", "dir3".....
 
-###Exemple de docker file pour le projet IPEXpress : 
+###Exemple de docker file minimal pour le projet IPEXpress : 
 
     FROM kwidz/ipexpress
     ENTRYPOINT service apache2 start; service mysql start; service rpcbind start ; /opt/ipexpress/bin/ipex-mount ; bash

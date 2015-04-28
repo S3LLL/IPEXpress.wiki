@@ -25,4 +25,4 @@ Dans cette section décrirons certaine partie de l’application afin de facilit
 - [umount](https://github.com/Ricain/ipexpress/wiki/umount) démonter les images des distribution
 
 ## Technologies
-- [Docker](https://github.com/S3LLL/IPEXpress/wiki/Docker)
+- [Docker](https://github.com/S3LLL/IPEXpress/wiki/Docker) virtualisation / automatisation et simplicité de déploiement (Vous n'avez plus besoin de comprendre le projet pour vous en servir !)

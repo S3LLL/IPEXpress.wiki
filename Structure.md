@@ -6,7 +6,7 @@ Le projet IPEXpress est organisé de la maniére suivante:
 
 Ce répertoire ne contient que des éléments nécessaires à l'installation ou à la documentation. On y trouve surtout des fichiers de configuration d'exemple.
 
-Pour plus d'information sur l'installation, voir [ce tutoriel](https://github.com/S3LLL/IPEXpress/wiki/Installation).
+Pour plus d'informations sur l'installation, voir [ce tutoriel](https://github.com/S3LLL/IPEXpress/wiki/Installation).
 
 ## bin
 

@@ -97,7 +97,7 @@ Pour supprimer, il s'agit juste de supprimer et démonter le répertoire au nom 
 
 ```
 # ipex-umount
-# rm -rf /opt/IPEXpress/distrib/NOM_DISTRIB
+# rm -rf /opt/IPEXpress/distrib/NOM_DISTRIBUTION
 ```
 Voir [ipex-umount](https://github.com/S3LLL/IPEXpress/wiki/umount) pour plus de documentation.
 

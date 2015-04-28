@@ -93,11 +93,34 @@ Commande utilisée pour donner l’accès à un répertoire de votre machine hô
 
     VOLUME "dir1", "dir2", "dir3".....
 
-####Exemple de docker file pour le projet IPEXpress : 
+###Exemple de docker file pour le projet IPEXpress : 
 
     FROM kwidz/ipexpress
-    CMD service apache2 start
-    CMD service mysql start
-    CMD service rpcbind start
-    CMD /opt/ipexpress/bin/ipex-mount
+    ENTRYPOINT service apache2 start; service mysql start; service rpcbind start ; /opt/ipexpress/bin/ipex-mount ; bash
 
+Maintenant on peux créer notre image en exécutant : 
+
+    docker build -t ipexpress .
+
+Le -t sert à donner un nom à notre image (tag)
+
+Puis pour démarrer notre conteneur on fait docker run -it -p 80:80 -p 2049:2049 -p 111:111/udp -p 111:111 -p 2049:2049/udp -p 40002:40002 -p 40002:40002/udp -p 4002:4002 -p 4002:4002/udp --privileged ipexpress
+
+Nous sommes dès à présent logué dans le container. On peux donc ajouter des distributions au projet IPEXpress ou en supprimer. Chaque option -p HostPort:ContainerPort veux dire que l'on redirige le port de la machine hôte vers le port du container. pour plus d'explications rendez vous ici : [intégration à docker](https://github.com/S3LLL/IPEXpress/wiki/Int%C3%A9gration-%C3%A0-docker)
+Si vous ne voulez pas/plus faire de modification vous pouvez simplement faire un ctrl+p^q ou encore ajouter un -d dans la commande de démarrage pour que le conteneur se détache tout seul.
+
+###Sauvegarde !
+
+Attention, si vous faites plein de modifications dans un conteneur et que vous le relancez, vous perdrez vos modifications, il ne faut pas oublier de faire un docker commit !
+
+####Commit
+
+Pour faire un commit il vous suffit de quitter le conteneur ctrl+d pour quitter ou ctrl+p^q pour simplement détacher 
+puis un 
+    docker ps 
+qui vous donnera l'id (qui est aussi dans le prompt de votre conteneur) et de faire : 
+
+    docker commit id ipexpress 
+
+bien sûr ipexpress peut être remplacé par le nom de votre image ou un autre nom si vous voulez faire une sauvegarde dans une autre image.
+ 

@@ -24,7 +24,7 @@ Le script exécuté sans erreur va faire les étapes suivantes:
 
 1. établir une liste des distributions dans le répertoire [distrib](https://github.com/Ricain/ipexpress/wiki/distrib)
 2. établir une liste des fichiers à monter en lisant les fichiers `param.json` de chaque distribution
-3. appeller la commande `mount -o loop` pour chaque distribution dans le répertoire [mounted](https://github.com/Ricain/ipexpress/tree/master/nfs/mounted)
+3. appeler la commande `mount -o loop` pour chaque distribution dans le répertoire [mounted](https://github.com/Ricain/ipexpress/tree/master/nfs/mounted)
 4. inscrire le répertoire de chaque distribution dans le fichier `/etc/exports`
 5. redémarrer le serveur NFS
 

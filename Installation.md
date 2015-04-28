@@ -1,6 +1,6 @@
 Sur cette page nous allons voir comment installer l'application.
 
-# Dépendance
+# Dépendances
 
 Avant de lancer l'installation, assurez vous de bien avoir les éléments suivant installés:
 

@@ -1,4 +1,4 @@
-# Distribution
+# Distributions
 
 Les distributions disponibles sont considérées comme des données de l'application. En effet celles ci ne sont pas exécutées mais transmises aux clients.
 

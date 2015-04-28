@@ -9,7 +9,7 @@ Le conteneur (container dans le langage technique de docker) est donc géré à 
 La façon de gérer les connexion réseau est aussi très simple, il vous suffit d'indiquer que vous voulez publier votre port (on verra cela un peu plus tard).
 Docker permet aussi de faire de l'automatisation de tâches notamment grâce au DOCKERFILE qui permet de lancer des commandes et de créer une image. Ce qui permet de publier un conteneur qui installera automatiquement la dernière version d'apache et mysql par exemple. 
 ##Comment ça fonctionne ?
-#Le Docker file
+###Le Docker file
 _Il faut savoir qu'il n'est pas nécessaire d'avoir un dockerfile pour créer des conteneurs mais celui ci permet d'automatiser les tâches de manière efficace pour créer une image._
 La syntaxe du Dockerfile est plutôt simple il suffit de mettre des sections : 
 
@@ -23,14 +23,73 @@ La syntaxe du Dockerfile est plutôt simple il suffit de mettre des sections :
 8. RUN
 9. USER
 11. VOLUME
-12. WORKDIR
+
+####ADD
 
 Qui permettent toute de déclarer un type d'instructions.
 La commande ADD prends deux arguments (une source et une destination) elle copie le fichier de la source dans la destination (pour copier une image de base en ligne sur votre ordinateur local par exemple)
 
-ADD ubuntu MaNouvelleImage
+    ADD ubuntu MaNouvelleImage
 
 Cette commande copiera ubuntu (qui est une image de base très légère) sur la nouvelle image "MaNouvelleImage"
 
 >Notons que lorsque docker ne trouve pas une image il vas essayer de la chercher dans le docker hub donc dans notre cas ubuntu seras téléchargé depuis docker hub.
+
+####CMD
+
+CMD est utilisée pour exécuter une commande au lancement de notre container une fois celui ci construit par exemple : 
+
+    CMD echo "bonjour"
+
+> Ce conteneur affichera bonjour à son lancement. 
+> C'est donc la commande initiale
+
+####ENTRYPOINT
+
+C'est aussi une commande qui s'exécute au démarrage du conteneur. Par contre, il n'y a qu'une seule commande qui s'exécute.  
+
+####ENV
+
+ENV sert à déclarer des variables d’environnement sous forme clé=valeur : 
+    
+    ENV VAR 7
+
+####EXPOSE
+
+Cette section est importante si vous voulez déployer une application réseau avec docker. En effet la section EXPOSE permet de dire sur quels ports va écouter le conteneur.
+
+    EXPOSE PORT
+
+####FROM
+
+Cette section définit l'image de base pour commencer le processus de création de votre image.
+
+    FROM ubuntu 
+
+>Prendra ubuntu pour image de base
+
+####MAINTAINER
+
+Simplement le nom de la personne qui à créé le conteneur
+
+MAINTAINER NomDaLauteur
+
+####RUN
+
+Fonctionne sous la forme RUN commande 
+La commande s’exécutera lors de la création de l'image. Il faut voir docker un peu comme un programme, run s'éxécute lors de la "compilation" (la création de l'image) et CMD et ENTRYPOINT s'éxécute au démarrage du conteneur (exécution).
+
+    RUN apt-get update
+
+####USER 
+
+Simplement utilisée pour définir le nom d'utilisateur qui exécute le processus 
+
+    USER [UID]
+
+####VOLUME 
+
+Commande utilisée pour donner l’accès à un répertoire de votre machine hôte à votre conteneur 
+
+    VOLUME "dir1", "dir2", "dir3".....
 

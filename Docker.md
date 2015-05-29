@@ -127,6 +127,7 @@ bien sûr ipexpress peut être remplacé par le nom de votre image ou un autre n
 ####Se connecter à un conteneur : 
 
 Pour accéder au conteneur, il suffit de l'attacher avec 
+    
     docker attach identifiant
 
 et pour le détacher, il faut faire ctrl+p^q

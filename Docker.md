@@ -123,4 +123,13 @@ qui vous donnera l'id (qui est aussi dans le prompt de votre conteneur) et de fa
     docker commit id ipexpress 
 
 bien sûr ipexpress peut être remplacé par le nom de votre image ou un autre nom si vous voulez faire une sauvegarde dans une autre image.
+
+####Se connecter à un conteneur : 
+
+Pour accéder au conteneur, il suffit de l'attacher avec 
+    docker attach identifiant
+
+et pour le détacher, il faut faire ctrl+p^q
+
+
  
